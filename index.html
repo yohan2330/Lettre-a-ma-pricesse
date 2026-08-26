@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour toi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts-bg" id="heartsBg" aria-hidden="true"></div>
+
+<button class="close-btn" id="closeBtn">Fermer la lettre</button>
+<button class="music-btn" id="musicBtn" aria-label="Couper la musique">🔊</button>
+
+<!-- Remplace "my music.mp3" par le nom de ton propre fichier audio, placé dans le même dossier -->
+<audio id="bgMusic" src="my music.mp3" loop preload="auto"></audio>
+
+<div class="scene">
+
+  <div class="envelope-wrap" id="envelopeWrap">
+    <div class="envelope" id="envelope">
+      <div class="env-body"></div>
+      <div class="env-pocket"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z"/></svg>
+      </div>
+      <div class="env-label">pour toi</div>
+    </div>
+    <p class="env-hint">appuie sur l'enveloppe pour l'ouvrir</p>
+  </div>
+
+  <div class="stage" id="stage">
+
+    <figure class="polaroid p1">
+      <div class="frame">
+        <img src="photo 1.jpeg" alt="Nous deux" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>toi &amp; moi</figcaption>
+    </figure>
+
+    <figure class="polaroid p2">
+      <div class="frame">
+        <img src="photo 2.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>ce jour-là</figcaption>
+    </figure>
+
+    <figure class="polaroid p3">
+      <div class="frame">
+        <img src="photo 3.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>ton sourire</figcaption>
+    </figure>
+
+    <figure class="polaroid p4">
+      <div class="frame">
+        <img src="photo 4.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>nous</figcaption>
+    </figure>
+
+    <figure class="polaroid p5">
+      <div class="frame">
+        <img src="photo 5.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>encore</figcaption>
+    </figure>
+
+    <figure class="polaroid p6">
+      <div class="frame">
+        <img src="photo 6.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>et encore</figcaption>
+    </figure>
+
+    <figure class="polaroid p7">
+      <div class="frame">
+        <img src="photo 7.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>notre histoire</figcaption>
+    </figure>
+
+    <figure class="polaroid p8">
+      <div class="frame">
+        <img src="photo 8.jpeg" alt="Un souvenir" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<svg viewBox=\'0 0 24 24\'><path d=\'M12 21s-7.5-4.6-10-9.2C.4 8.6 2 5 5.5 5c2 0 3.4 1.1 4.1 2.3C10.3 6.1 11.7 5 13.7 5 17.2 5 18.8 8.6 22 11.8 19.5 16.4 12 21 12 21z\'/></svg>'}))">
+      </div>
+      <figcaption>mon amour</figcaption>
+    </figure>
+
+    <article class="letter">
+      <p class="letter-eyebrow">une lettre pour toi</p>
+      <h1>Tu es forte. Tu l'as toujours été.</h1>
+
+      <p>Depuis toute petite, tu vis avec cette douleur. C'est une maladie qui a grandi avec toi, une maladie difficile, bien évidemment, mais que tu as toujours essayé de surmonter, tant bien que mal, avec le sourire. En pensant à ta famille, à ceux que tu aimes, tu as trouvé la force d'avancer malgré tout.</p>
+
+      <p>Quand on te regarde, on pourrait croire qu'il n'y a rien. Ton sourire peut cacher tellement de choses. Pourtant, à l'intérieur, tu souffres. Entre la maladie, les médicaments et tout ce que tu traverses, tu as appris à ne pas laisser ta douleur apparaître sur ton visage. À part moi et ta famille, peu de personnes savent réellement ce que tu vis, parce que c'est toi-même qui as choisi de ne pas montrer cette partie de toi.</p>
+
+      <p>Et pour tout ça, je veux simplement te dire une chose : <span class="accent">tu es forte</span>. Tu l'as toujours été. Et tu me l'as prouvé.</p>
+
+      <p>Malgré tout ce que tu traverses, tu as continué d'avancer. D'autres auraient pu abandonner, tomber dans la paresse, s'enfermer dans la tristesse ou dans la dépression. Mais toi, tu as choisi de continuer. Tu as choisi de vivre. Tu as choisi de croire en ton avenir. Tu veux voir les belles choses que le monde a à t'offrir et celles que Dieu te réserve.</p>
+
+      <p>Et pour cela, je te dis un grand merci.</p>
+
+      <p>Merci, parce que c'est aussi grâce à tous tes efforts, à ta détermination et à ton courage que nous avons réussi à nous rencontrer. Malgré les difficultés, tu as continué à te battre pour vivre la vie dont tu rêves, pour avancer et pour devenir la personne que tu veux être.</p>
+
+      <p>Même cette opération n'a pas été facile pour toi. Que ce soit avant, pendant ou après, tu as eu peur. Tu as stressé. Tu as pleuré toutes les larmes de ton corps. Tu t'es inquiétée. Mais malgré tout, tu as réussi à traverser cette épreuve. Et aujourd'hui, ça va. Aujourd'hui, ça va beaucoup mieux. Et encore une fois, tu as prouvé à quel point tu étais forte.</p>
+
+      <p>Tu sais, je n'ai pas vraiment l'habitude de pleurer ou de montrer ce que je ressens à travers mon visage ou mes larmes. Pourtant, avec toi, certaines choses me touchent d'une manière que je n'aurais jamais imaginée.</p>
+
+      <p>Je me souviens d'une petite anecdote. Je ne sais plus exactement à quel moment c'était, ni même comment c'est arrivé, mais nous étions chez toi, tous les deux. Pendant mon sommeil, j'ai pleuré. Je ne sais toujours pas vraiment pourquoi ni comment, mais je crois que cela montre à quel point tu comptes pour moi, à quel point je tiens à toi.</p>
+
+      <p>Tu es une personne merveilleuse. Tu es belle, et ton sourire a quelque chose de spécial. Moi, je le vois. Ton sourire me permet parfois d'aller mieux. Il me donne la force d'avancer.</p>
+
+      <p>Tu as toujours été là pour moi. Tu as su me donner de bons conseils. Tu as su me remonter le moral dans les moments où ça n'allait pas. Tu as contribué à changer la personne que j'étais. Tu m'aides à avancer, à devenir une meilleure personne et à aller de mieux en mieux.</p>
+
+      <p>Alors merci.</p>
+
+      <p>Je ne saurais même pas vraiment te remercier autrement qu'en te disant simplement : merci. Parce que je t'aime. Parce que tu es l'une des meilleures personnes qui me soient arrivées en 2026.</p>
+
+      <p>Tu m'as aidé. Tu m'as guidé. Tu m'as accompagné. Tu m'as chouchouté, dorloté. Tu m'as fait sourire dans des moments où peut-être je n'en avais même pas envie.</p>
+
+      <p>Merci pour tout ça.</p>
+
+      <p>Et encore une fois, tout ce que je veux que tu retiennes, c'est que tu es forte. Même quand tu as peur, tu fais des efforts. Pour ta famille, pour moi, pour nous. Tu traverses beaucoup de choses dont tu ne veux pas toujours parler, des choses que tu préfères garder pour toi, parce que tu ne veux pas que les autres s'inquiètent ou sachent tout ce que tu ressens.</p>
+
+      <p>Mais malgré tout cela, tu continues.</p>
+
+      <p>Et je veux aussi te remercier pour la confiance que tu m'accordes. Merci de continuer à me faire confiance et de me laisser entrer dans une partie de ton monde, même lorsque ce n'est pas facile pour toi de parler ou de montrer ce que tu ressens.</p>
+
+      <p>Pour finir, je voudrais préciser une chose concernant ce que je t'ai envoyé. ce n'est pas spécialement lié à ce qui s'est passé hier. C'est quelque chose que je voulais faire depuis longtemps.</p>
+
+      <p>J'ai simplement repoussé le moment, parfois par paresse, parfois à cause de mon ordinateur ou de certaines choses qui m'ont empêché de le faire plus tôt. Mais l'idée était là depuis longtemps. Donc si cela arrive aujourd'hui, ce n'est pas à cause de ce qui s'est passé hier. C'est simplement quelque chose que je voulais faire pour toi depuis un moment.</p>
+
+      <p>J'espère sincèrement que cela te fera plaisir et que tu sauras apprécier tout ce qu'il y a derrière ces mots.</p>
+
+      <p>Parce qu'au fond, tout ce que je veux te dire tient en quelques mots :</p>
+
+      <p class="accent">Tu es forte. Tu es courageuse. Tu es merveilleuse. Et je suis reconnaissant de t'avoir dans ma vie.</p>
+
+      <p class="signature">Merci d'être toi. ❤️</p>
+    </article>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
